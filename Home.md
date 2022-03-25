@@ -12,3 +12,7 @@
 | internet studies researcher | get transcripts for a set of videos | I can look for the appearance of certain words or phrases across a collection of videos |
 | internet studies researcher  | detect shots/transitions for a set of videos | study and compare the composition of a collection of videos |
 | internet studies researcher  | experiment with detecting the presence/absence of different kinds of objects and entities | study and compare the composition of a collection of videos |
+
+# Examples of research projects/studies
+
+  * Bounegru, L., De Pryck, K., Venturini, T., & Mauri, M. (2020). “We only have 12 years”: YouTube and the IPCC report on global warming of 1.5ºC. *First Monday*, 25(2). https://doi.org/10.5210/fm.v25i2.10112
