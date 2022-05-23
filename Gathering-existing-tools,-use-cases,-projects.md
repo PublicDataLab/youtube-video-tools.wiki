@@ -2,7 +2,7 @@
 
   * [YouTube Data Tools](https://tools.digitalmethods.net/netvizz/youtube/) - "a collection of simple tools for extracting data from the YouTube platform via the YouTube API"
   * [youtube-dl](https://youtube-dl.org/) - "command-line program to download videos from YouTube.com and a few more sites"
-  * [videogrep](https://github.com/antiboredom/videogrep) - "command line tool that searches through dialog in video files (using .srt or .vtt subtitle tracks, or pocketsphinx transcriptions) and makes supercuts based on what it finds"
+  * [videogrep](https://github.com/antiboredom/videogrep) (docs for new version [here](https://lav.io/notes/videogrep-tutorial/)) - "command line tool that searches through dialog in video files (using .srt or .vtt subtitle tracks, or pocketsphinx transcriptions) and makes supercuts based on what it finds"
 
 # User stories
 
